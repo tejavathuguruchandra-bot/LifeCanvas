@@ -1,0 +1,41 @@
+<!DOCTYPE html> 
+<html lang="en"> 
+<head> 
+<meta charset="UTF-8"> 
+<meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+<title>LifeCanvas | Productivity Dashboard</title> 
+<link rel="stylesheet" href="LifeCanvas.css"> 
+</head> 
+<body> 
+<header class="navbar"> 
+<h1>LifeCanvas       
+</h1> 
+<button id="themeToggle">  
+</header> 
+</button> 
+<section class="hero"> 
+<h2>Design Your Day. Complete Your Goals.</h2> 
+<p>Your personal productivity canvas</p> 
+</section> 
+<section class="task-form"> 
+<h3>Add New Task</h3> 
+<form id="taskForm"> 
+<input type="text" id="taskInput" placeholder="Enter task..." required> 
+<button type="submit">Add Task</button> 
+</form> 
+</section> 
+<section class="dashboard"> 
+<h3>Daily Progress</h3> 
+
+<p id="progressText">Completed: 0 / 0</p> 
+<div class="progress-bar"> 
+<div id="progressFill"></div> 
+</div> 
+</section> 
+<section class="task-list" id="taskList"></section> 
+<footer> 
+<p>© 2026 LifeCanvas | Front-End Web Project</p> 
+</footer> 
+<script src="LifeCanvas.js"></script> 
+</body> 
+</html> 
