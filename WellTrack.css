@@ -1,0 +1,169 @@
+* { 
+margin: 0; 
+padding: 0; 
+box-sizing: border-box; 
+font-family: "Segoe UI", sans-serif; 
+} 
+body { 
+background: #f4f7f6; 
+color: #222; 
+transition: 0.3s; 
+} 
+/* NAVBAR */ 
+.navbar { 
+display: flex; 
+justify-content: space-between; 
+padding: 1rem 2rem; 
+
+background: #2ecc71; 
+color: white; 
+align-items: center; 
+} 
+.navbar h1 { 
+font-size: 1.8rem; 
+} 
+.nav-actions button { 
+background: transparent; 
+border: none; 
+font-size: 1.3rem; 
+cursor: pointer; 
+} 
+/* HERO */ 
+.hero { 
+text-align: center; 
+padding: 3rem 1rem; 
+background: linear-gradient(to right, #2ecc71, #27ae60); 
+color: white; 
+} 
+.hero h2 { 
+font-size: 2rem; 
+
+margin-bottom: 0.5rem; 
+} 
+/* FORM */ 
+.habit-form { 
+max-width: 600px; 
+margin: 2rem auto; 
+background: white; 
+padding: 1.5rem; 
+border-radius: 10px; 
+box-shadow: 0 4px 15px rgba(0,0,0,0.1); 
+} 
+
+.habit-form h3 { 
+margin-bottom: 1rem; 
+} 
+.habit-form form { 
+display: flex; 
+gap: 0.7rem; 
+flex-wrap: wrap; 
+} 
+.habit-form input, 
+.habit-form select { 
+flex: 1; 
+padding: 0.7rem; 
+
+border-radius: 6px; 
+border: 1px solid #ccc; 
+}
+.habit-form button { 
+padding: 0.7rem 1.2rem; 
+background: #2ecc71; 
+border: none; 
+border-radius: 6px; 
+color: white; 
+cursor: pointer; 
+} 
+/* DASHBOARD */ 
+.dashboard { 
+max-width: 600px;
+margin: 1rem auto; 
+} 
+.progress-box { 
+background: white; 
+padding: 1.5rem; 
+border-radius: 10px; 
+box-shadow: 0 4px 15px rgba(0,0,0,0.1); 
+} 
+.progress-bar { 
+
+width: 100%; 
+height: 14px; 
+background: #ddd; 
+border-radius: 10px; 
+margin-top: 0.6rem; 
+overflow: hidden; 
+} 
+#progressFill { 
+height: 100%; 
+width: 0%; 
+background: #2ecc71; 
+transition: 0.4s; 
+} 
+/* HABIT LIST */ 
+.habit-list { 
+max-width: 900px; 
+margin: 2rem auto; 
+display: grid; 
+grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); 
+gap: 1rem; 
+padding: 0 1rem; 
+} 
+.habit-card { 
+background: white; 
+ 
+padding: 1.2rem; 
+border-radius: 10px; 
+box-shadow: 0 4px 12px rgba(0,0,0,0.1); 
+display: flex; 
+flex-direction: column; 
+gap: 0.6rem; 
+} 
+.habit-card.completed { 
+opacity: 0.6; 
+text-decoration: line-through; 
+} 
+.habit-card h4 { 
+color: #2ecc71; 
+} 
+.habit-actions { 
+display: flex; 
+justify-content: space-between; 
+margin-top: 0.6rem; 
+} 
+.habit-actions button { 
+border: none; 
+padding: 0.4rem 0.6rem; 
+border-radius: 6px; 
+
+cursor: pointer; 
+} 
+.complete-btn { 
+background: #3498db; 
+color: white; 
+} 
+.delete-btn { 
+background: #e74c3c; 
+color: white; 
+} 
+/* FOOTER */ 
+footer { 
+text-align: center; 
+padding: 1rem; 
+margin-top: 2rem; 
+color: #666; 
+} 
+/* DARK MODE */ 
+body.dark { 
+background: #121212; 
+color: #eee; 
+} 
+
+body.dark .habit-form, 
+body.dark .progress-box, 
+body.dark .habit-card { 
+background: #1e1e1e; 
+} 
+body.dark .progress-bar { 
+background: #444; 
+}  

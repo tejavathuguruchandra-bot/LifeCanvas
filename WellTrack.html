@@ -1,0 +1,56 @@
+<!DOCTYPE html> 
+<html lang="en"> 
+<head> 
+<meta charset="UTF-8" /> 
+<meta name="viewport" content="width=device-width, initial
+scale=1.0"/> 
+<title>WellTrack | Wellness Habit Tracker</title> 
+<link rel="stylesheet" href="WellTrack.css"> 
+</head> 
+<body> 
+<header class="navbar"> 
+<h1>WellTrack
+       
+</h1> 
+<div class="nav-actions"> 
+<button id="themeToggle">  </button> 
+</div> 
+</header> 
+<section class="hero"> 
+<h2>Track Your Wellness, Build Better Habits</h2> 
+<p>Stay consistent. Stay healthy. Stay mindful.</p> 
+</section> 
+ 
+<section class="habit-form"> 
+<h3>Add New Habit</h3> 
+<form id="habitForm"> 
+<input type="text" id="habitName" placeholder="Habit name (e.g. 
+Drink Water)" required> 
+<select id="habitCategory"> 
+<option value="Health">Health</option> 
+<option value="Fitness">Fitness</option> 
+<option value="Mental">Mental Wellness</option> 
+<option value="Lifestyle">Lifestyle</option> 
+</select> 
+<button type="submit">Add Habit</button> 
+</form> 
+</section> 
+<section class="dashboard"> 
+<div class="progress-box"> 
+<h3>Daily Progress</h3> 
+<p id="progressText">Completed: 0 / 0</p> 
+<div class="progress-bar"> 
+<div id="progressFill"></div> 
+</div> 
+</div> 
+</section> 
+<section class="habit-list" id="habitList"> 
+<!-- Habits will be rendered here --> 
+</section> 
+
+<footer> 
+<p>© 2026 WellTrack | Built with HTML, CSS & JavaScript</p> 
+</footer> 
+<script src="WellTrack.js"></script> 
+</body> 
+</html> 
